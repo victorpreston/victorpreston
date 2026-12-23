@@ -27,6 +27,8 @@ Software engineer in Nairobi, Kenya. I work across web apps, APIs, payments and 
   </a>
 </p>
 
+<img align="right" width="200" alt="Victor Preston" src="https://github.com/user-attachments/assets/e508b581-aef0-4907-8e91-94b36330a443" />
+
 ### Get in touch
 
 [LinkedIn](https://www.linkedin.com/in/victor-preston/) · [X](https://x.com/_victorpreston)
